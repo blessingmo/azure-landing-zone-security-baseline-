@@ -19,7 +19,7 @@ Organisations scaling workloads into Azure frequently hit the same three operati
 * **Late-Stage Security Bottlenecks:** Security reviews happen *after* deployment instead of inside pull requests, slowing delivery and driving up remediation costs.
 
 ### Solution Approach
-This baseline codifies **preventive, detective, and governance controls** into repeatable Infrastructure as Code (IaC). Every pull request is automatically linted, scanned for misconfigurations, and evaluated against custom OPA policies before code can merge—shifting cloud security left without blocking engineering velocity.
+This baseline codifies **preventive, detective, and governance controls** into repeatable Infrastructure as Code (IaC). Every pull request is automatically linted, scanned for misconfigurations, and evaluated against custom OPA policies before code can merge-shifting cloud security left without blocking engineering velocity.
 
 ---
 
